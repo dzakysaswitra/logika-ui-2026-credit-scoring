@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/
+*.csv
+!results/top_100_features_v8v10.csv

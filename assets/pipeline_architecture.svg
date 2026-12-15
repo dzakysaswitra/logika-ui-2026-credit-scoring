@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="390" viewBox="0 0 1040 390" role="img" aria-label="LOGIKA UI 2026 Credit Default Risk Scoring Pipeline Architecture">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="100%" stop-color="#0D1526"/>
+    </linearGradient>
+    <linearGradient id="emeraldBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F59E0B"/>
+    </marker>
+  </defs>
+
+  <style>
+    .kicker { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 600; letter-spacing: 2px; fill: #34D399; }
+    .h1 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 19px; font-weight: 700; fill: #F8FAFC; }
+    .step-num { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 1px; fill: #34D399; }
+    .step-num-gold { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 1px; fill: #F59E0B; }
+    .card-title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #F8FAFC; }
+    .item { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11.5px; fill: #CBD5E1; }
+    .muted { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; fill: #94A3B8; }
+    .metric { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; font-weight: 700; fill: #34D399; }
+    .metric-gold { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; font-weight: 700; fill: #F59E0B; }
+  </style>
+
+  <rect x="1" y="1" width="1038" height="388" rx="14" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="36" y="1" width="220" height="2.5" rx="1" fill="url(#emeraldBar)"/>
+
+  <!-- Header -->
+  <text x="36" y="38" class="kicker">DSC LOGIKA UI 2026  •  TEAM BIGDONS (DSC0057)</text>
+  <text x="36" y="64" class="h1">Zero-Leakage Quad-Engine Credit Default Risk Scoring Architecture</text>
+
+  <!-- Stage 1 -->
+  <rect x="36" y="92" width="218" height="260" rx="10" fill="#111A2E" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="52" y="116" class="step-num">01 / MULTI-TABLE INGESTION</text>
+  <text x="52" y="138" class="card-title">1,026 Pure Features</text>
+  <line x1="52" y1="150" x2="238" y2="150" stroke="#1E293B"/>
+  <text x="52" y="172" class="item">• Applications &amp; Profiles</text>
+  <text x="52" y="194" class="item">• Previous App Rejections</text>
+  <text x="64" y="210" class="muted">pa_rejection_ratio (KS 0.098)</text>
+  <text x="52" y="232" class="item">• Repayment &amp; DPD Streaks</text>
+  <text x="64" y="248" class="muted">rep_streak_30/60 (KS 0.265)</text>
+  <text x="52" y="270" class="item">• E-Commerce NTB Signals</text>
+  <text x="64" y="286" class="muted">spend_velocity_30_180 (0.185)</text>
+  <text x="52" y="310" class="item">• Strict Decision Cutoff</text>
+  <text x="64" y="326" class="muted">Zero Future Leakage</text>
+
+  <line x1="254" y1="222" x2="282" y2="222" stroke="#34D399" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Stage 2 -->
+  <rect x="288" y="92" width="228" height="260" rx="10" fill="#111A2E" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="304" y="116" class="step-num">02 / ZERO-LEAKAGE CV</text>
+  <text x="304" y="138" class="card-title">Quad-Engine Bagging</text>
+  <line x1="304" y1="150" x2="500" y2="150" stroke="#1E293B"/>
+
+  <rect x="304" y="164" width="196" height="38" rx="6" fill="#0B1324" stroke="#10B981" stroke-opacity="0.45"/>
+  <text x="314" y="180" class="item" font-weight="600">LGBM Shallow (7 leaves)</text>
+  <text x="314" y="195" class="muted">Core Pillar (~80.6% weight)</text>
+
+  <rect x="304" y="210" width="196" height="38" rx="6" fill="#0B1324" stroke="#1E293B"/>
+  <text x="314" y="226" class="item" font-weight="600">Quantile Logistic Reg.</text>
+  <text x="314" y="241" class="muted">Linear Smoother (~14.1%)</text>
+
+  <rect x="304" y="256" width="196" height="38" rx="6" fill="#0B1324" stroke="#1E293B"/>
+  <text x="314" y="272" class="item" font-weight="600">LGBM Deep (15 leaves)</text>
+  <text x="314" y="287" class="muted">2nd-Order Interactions (~3.1%)</text>
+
+  <rect x="304" y="302" width="196" height="38" rx="6" fill="#0B1324" stroke="#1E293B"/>
+  <text x="314" y="318" class="item" font-weight="600">XGBoost Hist (depth=4)</text>
+  <text x="314" y="333" class="muted">Orthogonal Diversity (~2.2%)</text>
+
+  <line x1="516" y1="222" x2="544" y2="222" stroke="#34D399" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Stage 3 -->
+  <rect x="550" y="92" width="212" height="260" rx="10" fill="#111A2E" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="566" y="116" class="step-num-gold">03 / DIRECT KS SEARCH</text>
+  <text x="566" y="138" class="card-title">Simplex Optimizer</text>
+  <line x1="566" y1="150" x2="746" y2="150" stroke="#1E293B"/>
+  <text x="566" y="174" class="item">• Locked Stratified K-Fold</text>
+  <text x="578" y="190" class="muted">Constant seed across engines</text>
+  <text x="566" y="216" class="item">• 5,000 Dirichlet Samples</text>
+  <text x="578" y="232" class="muted">Global simplex exploration</text>
+  <text x="566" y="258" class="item">• Coordinate Step Descent</text>
+  <text x="578" y="274" class="muted">Δ = 0.005 direct KS gain</text>
+  <text x="566" y="300" class="item">• Rank-to-Prob Calibration</text>
+  <text x="578" y="316" class="muted">Monotonic, 0 ties output</text>
+
+  <line x1="762" y1="222" x2="790" y2="222" stroke="#F59E0B" stroke-width="1.8" marker-end="url(#arrowGold)"/>
+
+  <!-- Stage 4 -->
+  <rect x="796" y="92" width="208" height="260" rx="10" fill="#0F1C2E" stroke="#10B981" stroke-opacity="0.6" stroke-width="1.4"/>
+  <text x="812" y="116" class="step-num">04 / VERIFIED OUTPUT</text>
+  <text x="812" y="138" class="card-title">Scoring Performance</text>
+  <line x1="812" y1="150" x2="988" y2="150" stroke="#1E293B"/>
+
+  <rect x="812" y="166" width="176" height="48" rx="7" fill="#081120" stroke="#10B981" stroke-opacity="0.4"/>
+  <text x="824" y="185" class="muted">OUT-OF-FOLD KS</text>
+  <text x="824" y="204" class="metric">≥ 0.5270+</text>
+
+  <rect x="812" y="224" width="176" height="48" rx="7" fill="#081120" stroke="#F59E0B" stroke-opacity="0.4"/>
+  <text x="824" y="243" class="muted">MEAN FOLD KS</text>
+  <text x="824" y="262" class="metric-gold">≥ 0.5285+</text>
+
+  <text x="812" y="298" class="item">• 30,000 Test Applications</text>
+  <text x="812" y="318" class="item">• Prior Default Rate: 13.58%</text>
+  <text x="812" y="338" class="item">• 100% Unique Ranks (0 Ties)</text>
+</svg>
