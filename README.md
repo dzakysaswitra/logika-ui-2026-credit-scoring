@@ -11,10 +11,7 @@ The solution models default probability across **30,000 test loan applications**
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dzakysaswitra/logika-ui-2026-credit-scoring/main/assets/pipeline_architecture_light.svg" />
-  <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dzakysaswitra/logika-ui-2026-credit-scoring/main/assets/pipeline_architecture_light.svg" />
   <img src="./assets/pipeline_architecture.svg" alt="Quad-Engine Credit Scoring Architecture" />
-</picture>
 </picture>
 
 ---
