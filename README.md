@@ -9,10 +9,7 @@ End-to-end **Credit Default Risk Scoring** pipeline developed by **Team Bigdons 
 
 The solution models default probability across **30,000 test loan applications** (default prior **13.58%**) by combining multi-table behavioral feature engineering (**1,026** leak-free features), a **Quad-Engine Multi-Seed Bagging** ensemble, and **Direct Simplex Kolmogorov-Smirnov (KS) Optimization**.
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dzakysaswitra/logika-ui-2026-credit-scoring/main/assets/pipeline_architecture_light.svg" />
-  <img src="./assets/pipeline_architecture.svg" alt="Quad-Engine Credit Scoring Architecture" />
-</picture>
+<img src="./assets/pipeline_architecture.svg" alt="Quad-Engine Credit Scoring Architecture" />
 
 ---
 
